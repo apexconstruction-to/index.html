@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+}
+footer {
+background: #1f2937;
+color: #fff;
+text-align: center;
+padding: 1.5rem;
+margin-top: 3rem;
+}
+</style>
+</head>
+<body>
+
+
+<header>
+<h1>ABC Construction & Renovation</h1>
+<nav>
+<a href="#services">Services</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+
+<section class="hero">
+<h2>Reliable Construction & Renovation Services</h2>
+<p>We specialize in residential and commercial renovations, delivering quality craftsmanship, clear communication, and on-time results.</p>
+<a href="#contact" class="btn">Request a Free Quote</a>
+</section>
+
+
+<section id="services">
+<h2>Our Services</h2>
+<div class="services">
+<div class="card">
+<h3>Home Renovations</h3>
+<p>Kitchens, bathrooms, basements, and full home remodels.</p>
+</div>
+<div class="card">
+<h3>New Construction</h3>
+<p>Custom builds, additions, and structural work.</p>
+</div>
+<div class="card">
+<h3>Commercial Projects</h3>
+<p>Offices, retail spaces, and tenant improvements.</p>
+</div>
+<div class="card">
+<h3>Repairs & Maintenance</h3>
+<p>Drywall, framing, flooring, and general repairs.</p>
+</div>
+</div>
+</section>
+
+
+<section id="projects">
+<h2>Recent Projects</h2>
+<div class="gallery">
+<div>Project Photo</div>
+<div>Project Photo</div>
+<div>Project Photo</div>
+<div>Project Photo</div>
+</div>
+</section>
+
+
+<section id="contact">
+<h2>Contact Us</h2>
+<div class="contact">
+<form>
+<input type="text" placeholder="Full Name" required />
+<input type="email" placeholder="Email Address" required />
+<input type="tel" placeholder="Phone Number" />
+<textarea rows="5" placeholder="Tell us about your project"></textarea>
+<button class="btn" type="submit">Send Message</button>
+</form>
+</div>
+</section>
+
+
+<footer>
+<p>&copy; 2025 ABC Construction & Renovation. All rights reserved.</p>
+</footer>
+
+
+</body>
+</html>
